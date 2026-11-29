@@ -1,6 +1,8 @@
 # 朱文硕 · 作品集网站
 
 > 影像 · 声音 · 故事 ｜ 一个纯静态、可直接部署到 GitHub Pages 的单页作品集
+>
+> 🔗 仓库：https://github.com/JasmineWZ/wenshuo-portfolio　｜　在线站点：https://jasminewz.github.io/wenshuo-portfolio/
 
 ## 站点内容
 
