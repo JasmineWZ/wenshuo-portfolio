@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF7F0">
+  <meta name="description" content="朱文硕（Wenshuo Zhu）作品集：广播电视编导、影像叙事、纪录片、音乐 IP 策划与新媒体内容。">
+  <title>朱文硕 · 作品集 | 影像 · 声音 · 故事</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 阅读进度条 -->
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- ================= 导航 ================= -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand__mark">朱</span>
+      <span class="brand__text">文硕<small>Wenshuo Zhu · Portfolio</small></span>
+    </a>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <a href="#home" class="nav__link is-active">首页</a>
+      <a href="#about" class="nav__link">关于</a>
+      <a href="#journey" class="nav__link">经历</a>
+      <a href="#works" class="nav__link">影像</a>
+      <a href="#music" class="nav__link">音乐</a>
+      <a href="#gallery" class="nav__link">幕后</a>
+      <a href="#contact" class="nav__link">联系</a>
+    </nav>
+    <a class="btn btn--ghost nav__cta" href="https://space.bilibili.com/280361149" target="_blank" rel="noopener noreferrer">B站 · 舟吾施 <span aria-hidden="true">↗</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <span class="hero__vertical" aria-hidden="true">以 · 影 · 像 · 叙 · 事</span>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> PORTFOLIO · 2021 — 2027</p>
+          <h1 id="heroTitle">把故事，<br>写进<span class="ink-underline">光</span>与<span class="ink-underline">声</span>里。</h1>
+          <p class="hero__lead">你好，我是 <strong>朱文硕</strong>。<br>广播电视编导 · 内容策划 · 影像叙事者。<br>用镜头记录人间，用声音留住温度。</p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#works">浏览作品 <span aria-hidden="true">→</span></a>
+            <a class="btn btn--text" href="#contact">和我聊聊 <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="hero__mini-stats" aria-label="个人数据速览">
+            <li><b>74</b><span>B站稿件</span></li>
+            <li><b>188.8万</b><span>累计播放</span></li>
+            <li><b>91</b><span>毕设得分</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <div class="slideshow" id="heroSlides" aria-label="作品剧照轮播">
+              <img class="slide is-active" src="assets/images/portraits/1.jpg" alt="《旧园春》剧照：园林中的两位女子" loading="eager">
+              <img class="slide" src="assets/images/portraits/4.jpg" alt="影片剧照" loading="lazy">
+              <img class="slide" src="assets/images/portraits/7.jpg" alt="影片剧照" loading="lazy">
+              <img class="slide" src="assets/images/portraits/11.jpg" alt="影片剧照" loading="lazy">
+              <img class="slide" src="assets/images/locations/location-scouting3.jpg" alt="勘景照片：中式园林建筑" loading="lazy">
+            </div>
+            <div class="hero__frame-caption">
+              <span class="hero__frame-index" id="slideIndex">01 / 05</span>
+              <span>STILLS FROM MY FILMS</span>
+            </div>
+            <div class="hero__dots" role="tablist" aria-label="选择剧照">
+              <button class="dot is-active" data-slide="0" role="tab" aria-label="第 1 张" aria-selected="true"></button>
+              <button class="dot" data-slide="1" role="tab" aria-label="第 2 张" aria-selected="false"></button>
+              <button class="dot" data-slide="2" role="tab" aria-label="第 3 张" aria-selected="false"></button>
+              <button class="dot" data-slide="3" role="tab" aria-label="第 4 张" aria-selected="false"></button>
+              <button class="dot" data-slide="4" role="tab" aria-label="第 5 张" aria-selected="false"></button>
+            </div>
+            <button class="hero__slide-btn hero__slide-btn--prev" id="slidePrev" aria-label="上一张">‹</button>
+            <button class="hero__slide-btn hero__slide-btn--next" id="slideNext" aria-label="下一张">›</button>
+          </div>
+          <div class="stamp" aria-hidden="true"><span>一<br>期<br>一<br>会</span></div>
+          <div class="hero__tag hero__tag--a">导演 / 编剧 / 剪辑</div>
+          <div class="hero__tag hero__tag--b">民国 · 昆曲 · 园林</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="向下滚动"><span></span>SCROLL</a>
+    </section>
+
+    <!-- ================= 跑马灯 ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>影像叙事 ✦ 纪录片 ✦ 声音设计 ✦ 音乐 IP 策划 ✦ 新媒体运营 ✦ 昆曲美学 ✦ 分镜与勘景 ✦</span>
+        <span>影像叙事 ✦ 纪录片 ✦ 声音设计 ✦ 音乐 IP 策划 ✦ 新媒体运营 ✦ 昆曲美学 ✦ 分镜与勘景 ✦</span>
+      </div>
+    </div>
+
+    <!-- ================= 关于我 ================= -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">01 / ABOUT ME</p>
+        <h2 id="aboutTitle">关于我<span class="title-dot">。</span></h2>
+        <p class="section__intro">一个喜欢把「想法」一步步变成「作品」的编导生。</p>
+      </div>
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <blockquote>「以编导的镜头、策划的笔，<br>记录人与地方的故事。」</blockquote>
+          <p>本科就读于北京工商大学嘉华学院广播电视编导专业，平均绩点 3.62、毕业设计 91 分；现于香港岭南大学攻读艺术科技与商业硕士。从脚本、分镜、实地拍摄到剪辑与声音设计，习惯把每一个环节都握在手里。</p>
+          <p>实习期间做过品牌内容、竞品调研与文旅新媒体：写过 6 篇品牌推文、剪过 24 条宣传视频、调研过 20 余处文旅点位。也在 B站运营个人账号 <strong>@舟吾施</strong>，把对古风音乐与影像的喜欢，做成了两首原创同人曲的策划。</p>
+          <div class="chips" aria-label="技能标签">
+            <span class="chip">导演 / 编剧</span><span class="chip">剪辑 · PR / 剪映</span>
+            <span class="chip">单反摄影</span><span class="chip">Photoshop</span>
+            <span class="chip">内容策划</span><span class="chip">新媒体运营</span>
+            <span class="chip">视听语言</span><span class="chip">CET-4</span>
+          </div>
+        </div>
+        <div class="about__collage reveal">
+          <figure class="collage__item collage__item--1"><img src="assets/images/portraits/2.jpg" alt="剧照一" loading="lazy"><figcaption>旧园春 · 剧照</figcaption></figure>
+          <figure class="collage__item collage__item--2"><img src="assets/images/portraits/13.jpg" alt="剧照二" loading="lazy"><figcaption>光影练习</figcaption></figure>
+          <figure class="collage__item collage__item--3"><img src="assets/images/locations/location-scouting6.jpg" alt="勘景照片" loading="lazy"><figcaption>勘景笔记</figcaption></figure>
+          <span class="collage__note" aria-hidden="true">behind<br>the lens ↗</span>
+        </div>
+      </div>
+
+      <div class="stats" id="stats" aria-label="数据一览">
+        <div class="stat"><b class="counter" data-target="74" data-suffix="">0</b><span>B站累计稿件</span></div>
+        <div class="stat"><b class="counter" data-target="188.8" data-decimals="1" data-suffix="万">0</b><span>累计播放量</span></div>
+        <div class="stat"><b class="counter" data-target="5193" data-suffix="">0</b><span>B站粉丝</span></div>
+        <div class="stat"><b class="counter" data-target="24" data-suffix=" 条">0</b><span>文旅宣传视频</span></div>
+      </div>
+    </section>
+
+    <!-- ================= 经历时间线 ================= -->
+    <section class="section journey" id="journey" aria-labelledby="journeyTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">02 / JOURNEY</p>
+        <h2 id="journeyTitle">走过的时间<span class="title-dot">。</span></h2>
+        <p class="section__intro">课堂、片场、办公室与自媒体的桌前，都是我的取景框。</p>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="经历分类">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="edu">教育背景</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="intern">实习经历</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="campus">校园 & 项目</button>
+      </div>
+
+      <div class="timeline" id="timelineEdu" role="tabpanel">
+        <article class="tl-item reveal">
+          <span class="tl-item__year">2021 — 2025</span>
+          <div class="tl-item__body"><span class="tl-item__tag">本科 · 广播电视编导</span>
+            <h3>北京工商大学嘉华学院</h3>
+            <p>主修视听语言、频道与节目包装、栏目策划、摄影技术、导演基础等。平均绩点 3.62，毕业设计 91 分；任校级组织形象大使委员会文艺部部长。</p></div>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-item__year">2026 — 2027</span>
+          <div class="tl-item__body"><span class="tl-item__tag">硕士 · 艺术科技与商业</span>
+            <h3>香港岭南大学</h3>
+            <p>中西方艺术史、设计思维与创新、艺科融合、互动艺术与科技、艺术金融与科技——把创作放进更开阔的商业与科技语境里重新理解。</p></div>
+        </article>
+      </div>
+
+      <div class="timeline" id="timelineIntern" role="tabpanel" hidden>
+        <article class="tl-item">
+          <span class="tl-item__year">2023.07 — 08</span>
+          <div class="tl-item__body"><span class="tl-item__tag">市场部实习生</span>
+            <h3>无锡江南电缆有限公司</h3>
+            <p>完成 6 篇品牌向公众号推文，将晦涩的技术文本转译为场景化表达，单篇点赞 100+；调研远东、宝胜、上上等 5 家头部竞品并输出《竞品内容分析》，优化建议获采纳、推文阅读量提升约 30%；与设计部 6 轮对接，统筹 7 份宣传物料落地。</p></div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-item__year">2024.10 — 2025.04</span>
+          <div class="tl-item__body"><span class="tl-item__tag">新媒体运营实习生</span>
+            <h3>苏州村上数智文旅科技有限公司</h3>
+            <p>输出 5 篇项目宣传推文；独立完成脚本、实拍与剪辑，制作 24 条宣传视频（20 条草鞋山人文景点教学视频 + 4 条活动宣传）；实地调研安吉余村、苏州长漾里 20 余处文旅点位、访谈 8 人，提出「矿山变青山」IP 与「稻田 + 民宿 + 手作」业态方案，被公司采纳为对外合作提案基础。</p></div>
+        </article>
+      </div>
+
+      <div class="timeline" id="timelineCampus" role="tabpanel" hidden>
+        <article class="tl-item">
+          <span class="tl-item__year">2022.09 — 2024.08</span>
+          <div class="tl-item__body"><span class="tl-item__tag">文艺部部长</span>
+            <h3>校级组织形象大使委员会</h3>
+            <p>管理 23 人团队，主导 3 场校级大型文艺活动：校园形象大使选拔赛（300+ 人）、礼仪风采展（200+ 人）、迎新晚会文艺板块。决赛设备故障时 5 分钟完成抢修，活动仅延后 8 分钟。</p></div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-item__year">2024.07 — 2025.06</span>
+          <div class="tl-item__body"><span class="tl-item__tag">毕业设计《旧园春》 · 导演 / 编剧 / 剪辑</span>
+            <h3>民国昆曲题材原创剧情短片</h3>
+            <p>刻画两位女性坚守戏曲传承、在时代动荡中追寻自由理想。独立承担编剧、导演、剪辑，辗转两座城市、四个外景地取景，以影像叙事融合传统戏曲美学。</p></div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-item__year">2022.02 — 至今</span>
+          <div class="tl-item__body"><span class="tl-item__tag">创作者 · 文娱策划</span>
+            <h3>个人自媒体 & 音乐 IP 策划</h3>
+            <p>运营 B站 / 抖音 / 小红书：B站 74 条稿件、188.8 万播放、5193 粉，多条万播万赞；抖音单条 8w+ 浏览。策划同人音乐作品《昭昭此月》，上线 4 个月酷狗、网易云收藏 800+。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 影像作品 ================= -->
+    <section class="section works" id="works" aria-labelledby="worksTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">03 / FILM & VIDEO</p>
+        <h2 id="worksTitle">影像作品<span class="title-dot">。</span></h2>
+        <p class="section__intro">从大二的广告与声音练习，到毕设的民国昆曲短片——点开任意一张，直接播放。</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="作品筛选">
+        <button class="filter is-active" data-filter="all">全部作品</button>
+        <button class="filter" data-filter="y2">大二 · 广告与声音</button>
+        <button class="filter" data-filter="y3">大三 · 纪录片</button>
+        <button class="filter" data-filter="y4">大四 · MV</button>
+        <button class="filter" data-filter="thesis">毕业设计</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card reveal" data-cat="y2" data-video="assets/videos/song-dynasty-ad.mp4" data-title="《Song Dynasty》广告片" data-meta="大二 · 2022 ｜ 广告影像 · 8 分 04 秒" data-desc="以宋代美学为灵感创作的广告短片，从概念、分镜到成片，练习用画面讲清一个产品的气质。" tabindex="0" role="button" aria-label="播放《Song Dynasty》广告片">
+          <div class="work-card__media"><img src="assets/posters/song-dynasty-ad.jpg" alt="《Song Dynasty》广告片画面" loading="lazy"><span class="work-card__play" aria-hidden="true">▶</span><span class="work-card__badge">AD · 08:04</span></div>
+          <div class="work-card__info"><span class="work-card__no">01</span><h3>《Song Dynasty》广告片</h3><p>宋代美学 · 广告创意 · 视觉叙事</p><span class="work-card__more">点击播放 <span aria-hidden="true">↗</span></span></div>
+        </article>
+
+        <article class="work-card reveal" data-cat="y2" data-video="assets/videos/hero-audio-design.mp4" data-title="《Hero》声音设计" data-meta="大二 · 2022 ｜ 声音设计 · 6 分 28 秒" data-desc="为影片重构声音空间：对白、环境音、拟音与配乐的层次设计，一次「用耳朵讲故事」的练习。" tabindex="0" role="button" aria-label="播放《Hero》声音设计">
+          <div class="work-card__media"><img src="assets/posters/hero-audio-design.jpg" alt="《Hero》声音设计画面" loading="lazy"><span class="work-card__play" aria-hidden="true">▶</span><span class="work-card__badge">SOUND · 06:28</span></div>
+          <div class="work-card__info"><span class="work-card__no">02</span><h3>《Hero》声音设计</h3><p>声音设计 · 音频叙事 · 混音</p><span class="work-card__more">点击播放 <span aria-hidden="true">↗</span></span></div>
+        </article>
+
+        <article class="work-card reveal" data-cat="y3" data-video="assets/videos/pet-funeral.mp4" data-title="《Pet Funeral》纪录片" data-meta="大三 · 2023 ｜ 纪录片 · 10 分 42 秒" data-desc="以克制而不打扰的镜头，记录一场关于陪伴与告别的仪式，探讨人与宠物之间难以言说的情感联结。" tabindex="0" role="button" aria-label="播放《Pet Funeral》纪录片">
+          <div class="work-card__media"><img src="assets/posters/pet-funeral.jpg" alt="《Pet Funeral》纪录片画面" loading="lazy"><span class="work-card__play" aria-hidden="true">▶</span><span class="work-card__badge">DOC · 10:42</span></div>
+          <div class="work-card__info"><span class="work-card__no">03</span><h3>《Pet Funeral》纪录片</h3><p>纪录片 · 实地跟拍 · 情感叙事</p><span class="work-card__more">点击播放 <span aria-hidden="true">↗</span></span></div>
+        </article>
+
+        <article class="work-card reveal" data-cat="y4" data-video="assets/videos/spring1918-mv.mp4" data-title="spring1918 MV" data-meta="大四 · 2024 ｜ 音乐影像 · 1 分 56 秒" data-desc="毕设短片《旧园春》的音乐影像延伸：把民国昆曲的身段、园林的光影，收进一支两分钟的 MV。" tabindex="0" role="button" aria-label="播放 spring1918 MV">
+          <div class="work-card__media"><img src="assets/posters/spring1918-mv.jpg" alt="spring1918 MV 画面" loading="lazy"><span class="work-card__play" aria-hidden="true">▶</span><span class="work-card__badge">MV · 01:56</span></div>
+          <div class="work-card__info"><span class="work-card__no">04</span><h3>spring1918 MV</h3><p>音乐影像 · 民国美学 · 毕业作品</p><span class="work-card__more">点击播放 <span aria-hidden="true">↗</span></span></div>
+        </article>
+
+        <article class="work-card work-card--wide reveal" data-cat="thesis" data-video="assets/videos/spring1918-summary.mp4" data-title="《旧园春》毕设摘要 · spring1918 summary" data-meta="毕业设计 · 2025 ｜ 剧情短片 · 4 分 31 秒 ｜ 导演 / 编剧 / 剪辑" data-desc="民国昆曲题材原创剧情短片，刻画两位女性坚守戏曲传承、在时代动荡中追寻自由与自我价值。独立承担编剧、导演、剪辑，辗转两座城市、四个外景地完成拍摄。毕设得分 91。点开本片，也可在上方播放同名 MV。" tabindex="0" role="button" aria-label="播放《旧园春》毕设摘要">
+          <div class="work-card__media"><img src="assets/posters/spring1918-summary.jpg" alt="《旧园春》毕设影片画面" loading="lazy"><span class="work-card__play" aria-hidden="true">▶</span><span class="work-card__badge">THESIS · 04:31</span></div>
+          <div class="work-card__info"><span class="work-card__no">05</span><h3>《旧园春》· 毕业设计</h3><p>民国 · 昆曲 · 女性叙事 ｜ 导演 / 编剧 / 剪辑</p><span class="work-card__more">点击播放 <span aria-hidden="true">↗</span></span></div>
+          <div class="work-card__still" aria-hidden="true"><img src="assets/images/portraits/6.jpg" alt="" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 音乐策划 ================= -->
+    <section class="section music" id="music" aria-labelledby="musicTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">04 / MUSIC PRODUCTION</p>
+        <h2 id="musicTitle">音乐策划<span class="title-dot">。</span></h2>
+        <p class="section__intro">两首原创同人曲，从企划、找人到落地——我担任<strong>策划</strong>。点开唱片，听听看。</p>
+      </div>
+
+      <div class="music-grid">
+        <!-- 昭昭此月 -->
+        <article class="record reveal" data-record="zhaozhao">
+          <div class="record__visual">
+            <div class="vinyl" id="vinyl-zhaozhao" aria-hidden="true"><span class="vinyl__label">昭<br>昭</span></div>
+            <img class="record__cover" src="assets/images/music-zhaozhao.jpg" alt="《昭昭此月》B站投稿封面" loading="lazy">
+          </div>
+          <div class="record__body">
+            <span class="record__label">花亦山心之月 · 文司宥原创同人曲 ｜ 2026</span>
+            <h3>昭昭此月</h3>
+            <p class="record__sing">演唱：<strong>沈谧仁</strong>（此间不语）　·　策划：<strong>朱文硕 / 舟吾施</strong></p>
+            <p class="record__detail">作词 君漪 ｜ 作曲 十枭 / 苏婵一 ｜ 编曲 为零 ｜ 混音 String 小迪<br>上线 4 个月，酷狗、网易云音乐收藏 <strong>800+</strong>。</p>
+            <blockquote class="record__lyric">「幸而有繁花正盛，昭昭我心，日月为证」</blockquote>
+            <div class="record__actions">
+              <button class="btn btn--solid btn--sm js-bili" data-bvid="BV11mJ56KEnz" data-name="昭昭此月 · 完整版 MV"><span aria-hidden="true">▶</span> 观看 B站 MV</button>
+              <button class="btn btn--ghost btn--sm js-lyrics" data-target="lyrics-zhaozhao">读几句歌词</button>
+            </div>
+            <div class="lyric-panel" id="lyrics-zhaozhao" hidden>
+              <p>似天上星将长夜披身，偏爱山海不囿于方寸</p>
+              <p>也曾悬命风波中，欲谋尽千机万重，而你却遥携春风，落入我眼中</p>
+              <p>向宿命赊来长风，才吹散眼中雾浓</p>
+              <p>至此长冬已终，眼底有春生</p>
+            </div>
+            <div class="record__links">
+              <a href="https://www.kuwo.cn/play_detail/593481130" target="_blank" rel="noopener noreferrer">酷我音乐 ↗</a>
+              <a href="https://pc.service.kugou.com/yueku/v8/album/single/195301946-91.html" target="_blank" rel="noopener noreferrer">酷狗音乐 ↗</a>
+              <a href="https://music.163.com/#/search/m/?s=%E6%98%AD%E6%98%AD%E6%AD%A4%E6%9C%88" target="_blank" rel="noopener noreferrer">网易云 ↗</a>
+              <a href="https://y.qq.com/n/ryqq/search?w=%E6%98%AD%E6%98%AD%E6%AD%A4%E6%9C%88" target="_blank" rel="noopener noreferrer">QQ音乐 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 燕赴堂前 -->
+        <article class="record reveal" data-record="yanfu">
+          <div class="record__visual">
+            <div class="vinyl" id="vinyl-yanfu" aria-hidden="true"><span class="vinyl__label">燕<br>赴</span></div>
+            <img class="record__cover" src="assets/images/music-yanfu.jpg" alt="《燕赴堂前》B站预告封面" loading="lazy">
+          </div>
+          <div class="record__body">
+            <span class="record__label">夜逸 · 原创同人曲 ｜ 2026</span>
+            <h3>燕赴堂前</h3>
+            <p class="record__sing">演唱：<strong>卡修Rui / 流浪的蛙蛙</strong>（feat. 阿黎Yuri）　·　策划：<strong>朱文硕 / 舟吾施</strong></p>
+            <p class="record__detail">从选题、邀约歌手到宣发节奏全程企划；2026 年 10 月上线各大音乐平台，B站同步发布原创同人曲预告。</p>
+            <blockquote class="record__lyric">「堂前燕叙，人间旧时约」</blockquote>
+            <div class="record__actions">
+              <button class="btn btn--solid btn--sm js-bili" data-bvid="BV1HDaV6tEUR" data-name="燕赴堂前 · B站预告"><span aria-hidden="true">▶</span> 观看 B站 预告</button>
+              <button class="btn btn--ghost btn--sm js-lyrics" data-target="lyrics-yanfu">读几句歌词</button>
+            </div>
+            <div class="lyric-panel" id="lyrics-yanfu" hidden>
+              <p>除非 生死难辞却</p>
+              <p>便盟 山海 白头约</p>
+              <p>堂前燕叙，人间旧时约</p>
+              <p class="lyric-panel__note">（歌词片段，完整版请移步音乐平台收听）</p>
+            </div>
+            <div class="record__links">
+              <a href="https://y.qq.com/n/ryqq/search?w=%E7%87%95%E8%B5%B4%E5%A0%82%E5%89%8D" target="_blank" rel="noopener noreferrer">QQ音乐 ↗</a>
+              <a href="https://music.163.com/#/search/m/?s=%E7%87%95%E8%B5%B4%E5%A0%82%E5%89%8D" target="_blank" rel="noopener noreferrer">网易云 ↗</a>
+              <a href="https://www.kugou.com/yy/html/search.html#searchType=song&searchKeyWord=%E7%87%95%E8%B5%B4%E5%A0%82%E5%89%8D" target="_blank" rel="noopener noreferrer">酷狗音乐 ↗</a>
+              <a href="https://www.bilibili.com/video/BV1HDaV6tEUR" target="_blank" rel="noopener noreferrer">B站预告 ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="music__note">ℹ️ 两首歌均以「舟吾施」名义策划；音乐平台链接指向歌曲页或站内搜索结果页，B站播放器内嵌官方投稿。</p>
+    </section>
+
+    <!-- ================= 幕后画廊 ================= -->
+    <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">05 / BEHIND THE SCENES</p>
+        <h2 id="galleryTitle">幕后与手稿<span class="title-dot">。</span></h2>
+        <p class="section__intro">剧照、勘景、分镜——成片之外，那些被留下来的过程。点击图片可放大浏览。</p>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="幕后分类">
+        <button class="tab is-active" role="tab" aria-selected="true" data-gallery="portraits">剧照 <span>19</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-gallery="locations">勘景 <span>7</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-gallery="storyboard">分镜 & 制作 <span>22</span></button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- ================= B站 CTA ================= -->
+    <section class="social" id="social" aria-labelledby="socialTitle">
+      <div class="social__inner">
+        <div class="social__copy reveal">
+          <p class="section__kicker section__kicker--light">06 / FIND ME ONLINE</p>
+          <h2 id="socialTitle">在 B站，<br>还有更多没放进来的片子。</h2>
+          <p>74 条稿件 · 188.8 万播放 · 5193 位朋友。<br>古风剪辑、同人企划、日常练习，都更新在那里。</p>
+          <a class="btn btn--light" href="https://space.bilibili.com/280361149" target="_blank" rel="noopener noreferrer">前往 @舟吾施 的主页 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="social__bars" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <span class="social__big" aria-hidden="true">舟吾施</span>
+      </div>
+    </section>
+
+    <!-- ================= 联系 ================= -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="section__head reveal">
+        <p class="section__kicker">07 / SAY HELLO</p>
+        <h2 id="contactTitle">聊聊合作<span class="title-dot">。</span></h2>
+        <p class="section__intro">影像、内容策划、新媒体或音乐企划，都欢迎来信。</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__card reveal">
+          <span class="contact__icon" aria-hidden="true">✉</span>
+          <h3>邮箱</h3>
+          <p id="emailText">zhuwenshuo0819@163.com</p>
+          <button class="btn btn--ghost btn--sm" id="copyEmail">复制邮箱地址</button>
+        </div>
+        <div class="contact__card reveal">
+          <span class="contact__icon" aria-hidden="true">☏</span>
+          <h3>电话</h3>
+          <p>188 0132 3965</p>
+          <a class="btn btn--ghost btn--sm" href="tel:18801323965">直接拨打</a>
+        </div>
+        <div class="contact__card reveal">
+          <span class="contact__icon" aria-hidden="true">◎</span>
+          <h3>坐标</h3>
+          <p>本科 · 北京<br>硕士在读 · 香港岭南大学</p>
+          <a class="btn btn--ghost btn--sm" href="https://space.bilibili.com/280361149" target="_blank" rel="noopener noreferrer">B站私信 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© 2026 朱文硕 · Wenshuo Zhu　｜　影像 · 声音 · 故事</p>
+      <p>Made with care · 图片与影像均为本人作品</p>
+      <a href="#top" class="footer__top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================= 弹层 ================= -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close aria-label="关闭播放窗口">×</button>
+      <div class="modal__video"><video id="modalVideo" controls playsinline preload="none"></video></div>
+      <h3 id="videoModalTitle"></h3>
+      <p class="modal__meta" id="videoModalMeta"></p>
+      <p class="modal__desc" id="videoModalDesc"></p>
+    </div>
+  </div>
+
+  <div class="modal" id="biliModal" role="dialog" aria-modal="true" aria-labelledby="biliModalTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel modal__panel--wide">
+      <button class="modal__close" data-close aria-label="关闭播放窗口">×</button>
+      <h3 id="biliModalTitle"></h3>
+      <div class="modal__iframe"><iframe id="biliFrame" src="" title="哔哩哔哩播放器" allowfullscreen allow="autoplay; fullscreen; picture-in-picture" scrolling="no" frameborder="0"></iframe></div>
+      <p class="modal__hint">若播放器无法加载，可<a id="biliFallback" href="#" target="_blank" rel="noopener noreferrer">在 B站打开 ↗</a></p>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片浏览" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="关闭图片浏览">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="上一张">‹</button>
+    <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="下一张">›</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="toTop" aria-label="回到顶部" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
